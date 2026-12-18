@@ -73,12 +73,11 @@ Saya bekerja di bidang **IT support, jaringan, dan infrastruktur server**. Fokus
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=hentostc06&show_icons=true&hide_title=true&hide_border=true&border_radius=22&bg_color=2B2340&title_color=FFA6C9&text_color=F4ECFF&icon_color=C9B8FF&ring_color=FF8FB8&rank_icon=github&include_all_commits=true" />
-  <img height="155" alt="Statistik GitHub hentostc06" src="https://github-readme-stats.vercel.app/api?username=hentostc06&show_icons=true&hide_title=true&hide_border=true&border_radius=22&bg_color=FFF4F9&title_color=FF5C97&text_color=5B4A73&icon_color=8B7CF6&ring_color=FF8FB8&rank_icon=github&include_all_commits=true" />
+  <img width="439" height="155" alt="Statistik GitHub hentostc06" src="https://github-readme-stats.vercel.app/api?username=hentostc06&show_icons=true&hide_title=true&hide_border=true&border_radius=22&bg_color=FFF4F9&title_color=FF5C97&text_color=5B4A73&icon_color=8B7CF6&ring_color=FF8FB8&rank_icon=github&include_all_commits=true" />
 </picture>
-&nbsp;
-<picture>
+&nbsp;<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=hentostc06&layout=compact&hide_border=true&border_radius=22&bg_color=1F2E35&title_color=FFA6C9&text_color=F4ECFF&langs_count=6" />
-  <img height="155" alt="Bahasa pemrograman yang paling sering dipakai" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hentostc06&layout=compact&hide_border=true&border_radius=22&bg_color=EFFBF7&title_color=FF5C97&text_color=5B4A73&langs_count=6" />
+  <img width="281" height="155" alt="Bahasa pemrograman yang paling sering dipakai" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hentostc06&layout=compact&hide_border=true&border_radius=22&bg_color=EFFBF7&title_color=FF5C97&text_color=5B4A73&langs_count=6" />
 </picture>
 
 </div>
