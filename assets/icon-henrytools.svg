@@ -1,16 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="Ikon HenryTools">
-  <title>HenryTools</title>
-  <rect x="2" y="2" width="92" height="92" rx="24" fill="#140E0A" stroke="#4A2E18" stroke-width="3"/>
-  <path d="M31 22 Q31 16 37 16 H54 L68 30 V72 Q68 78 62 78 H37 Q31 78 31 72 Z" fill="#FFF3DE" stroke="#F0C79A" stroke-width="4.5" stroke-linejoin="round"/>
-  <path d="M54 16 V30 H68" fill="#F6D9A8" stroke="#F0C79A" stroke-width="4" stroke-linejoin="round"/>
-  <circle cx="43" cy="48" r="2.8" fill="#1E293B"/>
-  <circle cx="57" cy="48" r="2.8" fill="#1E293B"/>
-  <path d="M45 55 Q50 60 55 55" fill="none" stroke="#F0C79A" stroke-width="3" stroke-linecap="round"/>
-  <ellipse cx="38.5" cy="53" rx="3.2" ry="2.1" fill="#D6001C" opacity=".55"/>
-  <ellipse cx="61.5" cy="53" rx="3.2" ry="2.1" fill="#D6001C" opacity=".55"/>
-  <path d="M42 67 H58" stroke="#F0C79A" stroke-width="3.5" stroke-linecap="round"/>
-  <g transform="translate(75, 64)">
-    <path d="M0 -8 Q 1.5 -1.5 8 0 Q 1.5 1.5 0 8 Q -1.5 1.5 -8 0 Q -1.5 -1.5 0 -8 Z" fill="#FF6B00"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Ikon HenryTools"><title>HenryTools — 3D PDF sheets</title>
+  <defs>
+    <linearGradient id="tbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1C1109"/>
+      <stop offset="1" stop-color="#0B0705"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="124" height="124" rx="28" fill="url(#tbg)" stroke="#4A2E18" stroke-width="2.5"/>
+  <path d="M16 7 H112" stroke="#F6C343" stroke-opacity=".3" stroke-width="2" stroke-linecap="round"/>
+  <g transform="translate(69.2,42.0)">
+  <ellipse cx="-1.2" cy="31.0" rx="46" ry="15" fill="#000000" opacity=".55"/>
+  <polygon points="38.1,18.0 -10.4,46.0 -10.4,50.0 38.1,22.0" fill="#A9855A"/>
+  <polygon points="-48.5,24.0 -10.4,46.0 -10.4,50.0 -48.5,28.0" fill="#6B4E2E"/>
+  <polygon points="0.0,-4.0 38.1,18.0 -10.4,46.0 -48.5,24.0" fill="#8A6A44"/>
+  <polygon points="38.1,11.0 -10.4,39.0 -10.4,43.0 38.1,15.0" fill="#E3C79B"/>
+  <polygon points="-48.5,17.0 -10.4,39.0 -10.4,43.0 -48.5,21.0" fill="#A9855A"/>
+  <polygon points="0.0,-11.0 38.1,11.0 -10.4,39.0 -48.5,17.0" fill="#C9A77A"/>
+  <polygon points="38.1,4.0 -10.4,32.0 -10.4,36.0 38.1,8.0" fill="#F2DFBE"/>
+  <polygon points="-48.5,10.0 -10.4,32.0 -10.4,36.0 -48.5,14.0" fill="#D9BF96"/>
+  <polygon points="0.0,-18.0 38.1,4.0 -10.4,32.0 -48.5,10.0" fill="#FFF7E8"/>
+  <g transform="matrix(0.866,0.5,-0.866,0.5,0,-22)">
+    <rect x="6" y="8" width="32" height="4" rx="1" fill="#B00514"/>
+    <rect x="6" y="17" width="23" height="3.4" rx="1" fill="#C9A77A"/>
+    <rect x="6" y="25" width="28" height="3.4" rx="1" fill="#C9A77A"/>
+    <rect x="6" y="33" width="17" height="3.4" rx="1" fill="#C9A77A"/>
+    <polygon points="32,44 44,44 44,56" fill="#D6001C"/>
+    <circle cx="13" cy="47" r="6" fill="#FF6B00"/><circle cx="13" cy="47" r="2.4" fill="#FFF7E8"/>
   </g>
-  <circle cx="21" cy="66" r="4" fill="#D6001C"/>
+  </g>
 </svg>

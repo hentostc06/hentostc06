@@ -1,22 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="36" viewBox="0 0 1120 36" role="img" aria-label="Pembatas dekoratif bergaya garis start MotoGP">
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="44" viewBox="0 0 1120 44" role="img" aria-label="Pembatas 3D: pita gradasi dengan kubus 93">
   <defs>
-    <linearGradient id="dline" gradientUnits="userSpaceOnUse" x1="40" y1="18" x2="1080" y2="18">
+    <linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#D6001C"/>
       <stop offset=".5" stop-color="#FF6B00"/>
       <stop offset="1" stop-color="#F6C343"/>
     </linearGradient>
-    <pattern id="dcheck" width="12" height="12" patternUnits="userSpaceOnUse">
-      <rect width="12" height="12" fill="#FFF7E8"/>
-      <rect width="6" height="6" fill="#0B0F14"/>
-      <rect x="6" y="6" width="6" height="6" fill="#0B0F14"/>
-    </pattern>
+    <linearGradient id="bevel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFB3BF"/>
+      <stop offset=".5" stop-color="#FFE9A8"/>
+      <stop offset="1" stop-color="#FFF7E8"/>
+    </linearGradient>
   </defs>
-  <path d="M40 18 H486" fill="none" stroke="url(#dline)" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 14"/>
-  <path d="M634 18 H1080" fill="none" stroke="url(#dline)" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 14"/>
-  <rect x="500" y="8" width="20" height="20" rx="4" fill="url(#dcheck)"/>
-  <rect x="600" y="8" width="20" height="20" rx="4" fill="url(#dcheck)"/>
-  <g transform="translate(560, 18)">
-    <circle r="17" fill="#120D09" stroke="#D6001C" stroke-width="3"/>
-    <text x="0" y="7" font-family="'Trebuchet MS', 'Verdana', sans-serif" font-size="18" font-weight="700" fill="#FFF7E8" text-anchor="middle">93</text>
+
+  <!-- left ribbon: top bevel, face, underside -->
+  <g>
+    <polygon points="40,18 512,18 500,12 28,12" fill="url(#bevel)" opacity=".55"/>
+    <polygon points="40,18 512,18 512,26 40,26" fill="url(#ribbon)"/>
+    <polygon points="40,26 512,26 500,32 28,32" fill="#5A070B" opacity=".85"/>
+  </g>
+  <!-- right ribbon -->
+  <g>
+    <polygon points="620,18 1080,18 1092,12 632,12" fill="url(#bevel)" opacity=".55"/>
+    <polygon points="608,18 1080,18 1080,26 608,26" fill="url(#ribbon)"/>
+    <polygon points="608,26 1080,26 1092,32 620,32" fill="#5A070B" opacity=".85"/>
+  </g>
+
+  <!-- center isometric cube with 93 on front face -->
+  <g transform="translate(560,22)">
+    <!-- ground shadow -->
+    <ellipse cx="0" cy="17" rx="26" ry="7" fill="#000000" opacity=".5"/>
+    <!-- top face -->
+    <polygon points="0,-20 22,-7 0,6 -22,-7" fill="#FFDB8A"/>
+    <!-- front-left face -->
+    <polygon points="-22,-7 0,6 0,24 -22,11" fill="#D6001C"/>
+    <!-- front-right face -->
+    <polygon points="22,-7 0,6 0,24 22,11" fill="#78090F"/>
+    <!-- 93 on front-left face: plane u 0..22, v 0..18 -->
+    <g transform="translate(-22,-7) skewY(30.24) scale(0.866,1)">
+      <text x="11" y="15" font-family="'Trebuchet MS','Verdana',sans-serif" font-size="13" font-weight="700" fill="#FFF3DE" text-anchor="middle">93</text>
+    </g>
   </g>
 </svg>

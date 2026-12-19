@@ -1,14 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="Ikon Course LMS">
-  <title>Course LMS</title>
-  <rect x="2" y="2" width="92" height="92" rx="24" fill="#140E0A" stroke="#4A2E18" stroke-width="3"/>
-  <path d="M48 40 C 40 33 29 33 21 37 V73 C 30 69 40 69 48 76 Z" fill="#FFF3DE" stroke="#F0C79A" stroke-width="4.5" stroke-linejoin="round"/>
-  <path d="M48 40 C 56 33 67 33 75 37 V73 C 66 69 56 69 48 76 Z" fill="#FFF3DE" stroke="#F0C79A" stroke-width="4.5" stroke-linejoin="round"/>
-  <path d="M0 7 C -10 -1 -8 -11 0 -5 C 8 -11 10 -1 0 7 Z" fill="#D6001C" transform="translate(34, 51) scale(.72)"/>
-  <path d="M56 47 H68 M56 55 H65" stroke="#F0C79A" stroke-width="3.5" stroke-linecap="round"/>
-  <path d="M22 30 L48 16 L74 30 L48 44 Z" fill="#D6001C" stroke="#F0C79A" stroke-width="4.5" stroke-linejoin="round"/>
-  <path d="M74 30 V44" fill="none" stroke="#F0C79A" stroke-width="3.5" stroke-linecap="round"/>
-  <circle cx="74" cy="47" r="4" fill="#FF6B00" stroke="#F0C79A" stroke-width="3"/>
-  <g transform="translate(80, 66)">
-    <path d="M0 -7 Q 1.3 -1.3 7 0 Q 1.3 1.3 0 7 Q -1.3 1.3 -7 0 Q -1.3 -1.3 0 -7 Z" fill="#F6C343"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Ikon Course LMS"><title>Course LMS — 3D laptop</title>
+  <defs>
+    <linearGradient id="tbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1C1109"/>
+      <stop offset="1" stop-color="#0B0705"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="124" height="124" rx="28" fill="url(#tbg)" stroke="#4A2E18" stroke-width="2.5"/>
+  <path d="M16 7 H112" stroke="#F6C343" stroke-opacity=".3" stroke-width="2" stroke-linecap="round"/>
+  <g transform="translate(54.2,59.0)">
+  <ellipse cx="11.8" cy="30.5" rx="50" ry="16" fill="#000000" opacity=".55"/>
+  <polygon points="50.2,24.0 15.6,44.0 15.6,49.0 50.2,29.0" fill="#3A2416"/>
+  <polygon points="-34.6,15.0 15.6,44.0 15.6,49.0 -34.6,20.0" fill="#7A5230"/>
+  <polygon points="0.0,-5.0 50.2,24.0 15.6,44.0 -34.6,15.0" fill="#C9A77A"/>
+  <g transform="matrix(0.866,0.5,-0.866,0.5,0,-5)"><rect x="5" y="6" width="48" height="28" rx="2" fill="#1B120B"/><rect x="8" y="9" width="5" height="4" rx="1" fill="#5E4326"/><rect x="15" y="9" width="5" height="4" rx="1" fill="#5E4326"/><rect x="22" y="9" width="5" height="4" rx="1" fill="#5E4326"/><rect x="29" y="9" width="5" height="4" rx="1" fill="#5E4326"/><rect x="36" y="9" width="5" height="4" rx="1" fill="#5E4326"/><rect x="43" y="9" width="5" height="4" rx="1" fill="#5E4326"/><rect x="8" y="15" width="5" height="4" rx="1" fill="#5E4326"/><rect x="15" y="15" width="5" height="4" rx="1" fill="#5E4326"/><rect x="22" y="15" width="5" height="4" rx="1" fill="#5E4326"/><rect x="29" y="15" width="5" height="4" rx="1" fill="#5E4326"/><rect x="36" y="15" width="5" height="4" rx="1" fill="#5E4326"/><rect x="43" y="15" width="5" height="4" rx="1" fill="#5E4326"/><rect x="14" y="23" width="30" height="3.6" rx="1.8" fill="#FF6B00"/></g>
+  <polygon points="50.2,-22.0 45.0,-19.0 45.0,27.0 50.2,24.0" fill="#78090F"/>
+  <polygon points="-5.2,-48.0 45.0,-19.0 45.0,27.0 -5.2,-2.0" fill="#1B120B"/>
+  <polygon points="0.0,-51.0 50.2,-22.0 45.0,-19.0 -5.2,-48.0" fill="#FF6B00"/>
+  <g transform="matrix(0.866,0.5,0,1,-5.2,-48)"><rect x="4" y="4" width="50" height="38" rx="2" fill="#1B120B" stroke="#5E4326" stroke-width="1.5"/><rect x="7" y="7" width="20" height="12" rx="2" fill="#FF6B00"/><polygon points="14,10 14,16 19.5,13" fill="#FFF7E8"/><rect x="31" y="7" width="19" height="4.6" rx="1.5" fill="#F6C343"/><rect x="31" y="14" width="12" height="4.6" rx="1.5" fill="#C9A77A"/><rect x="7" y="24" width="43" height="4" rx="2" fill="#3A2416"/><rect x="7" y="24" width="27" height="4" rx="2" fill="#F6C343"/><rect x="7" y="32" width="12" height="5" rx="1.5" fill="#D6001C"/><rect x="22" y="32" width="12" height="5" rx="1.5" fill="#3A2416"/></g>
   </g>
 </svg>

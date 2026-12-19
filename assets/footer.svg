@@ -1,71 +1,101 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="140" viewBox="0 0 1120 140" role="img" aria-labelledby="ftitle fdesc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="180" viewBox="0 0 1120 180" role="img" aria-labelledby="ftitle fdesc">
   <title id="ftitle">Makasih udah mampir!</title>
-  <desc id="fdesc">Kartu penutup gelap bergaya paddock MotoGP dengan bendera finish kotak-kotak dan tulisan: Makasih udah mampir! Semoga harimu menyenangkan — jangan lupa kasih bintang di repo yang kamu suka ya!</desc>
+  <desc id="fdesc">Kartu penutup 3D isometrik: bendera finish kotak-kotak di podium kiri, blok 93 di podium kanan, tulisan Makasih udah mampir! berekstrusi, dan garis MM93 · Marc Márquez · #93.</desc>
 
   <defs>
     <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0A0806"/>
-      <stop offset=".55" stop-color="#150F0A"/>
-      <stop offset="1" stop-color="#21130A"/>
+      <stop offset="0" stop-color="#090706"/>
+      <stop offset=".55" stop-color="#120C08"/>
+      <stop offset="1" stop-color="#1E1007"/>
     </linearGradient>
-    <pattern id="fcheck" width="20" height="20" patternUnits="userSpaceOnUse">
-      <rect width="20" height="20" fill="#FFF7E8"/>
-      <rect width="10" height="10" fill="#0B0F14"/>
-      <rect x="10" y="10" width="10" height="10" fill="#0B0F14"/>
+    <linearGradient id="fbar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D6001C"/>
+      <stop offset=".5" stop-color="#FF6B00"/>
+      <stop offset="1" stop-color="#F6C343"/>
+    </linearGradient>
+    <linearGradient id="pole" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6B4A2A"/>
+      <stop offset=".4" stop-color="#D9B37A"/>
+      <stop offset="1" stop-color="#7A5230"/>
+    </linearGradient>
+    <pattern id="fcheck" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#FFF3DE"/>
+      <rect width="8" height="8" fill="#120C08"/>
+      <rect x="8" y="8" width="8" height="8" fill="#120C08"/>
+      <animateTransform attributeName="patternTransform" type="translate" values="0 0; 0 16" dur="2.2s" repeatCount="indefinite"/>
     </pattern>
     <clipPath id="fclip">
-      <rect width="1120" height="140" rx="26"/>
+      <rect width="1120" height="180" rx="24"/>
     </clipPath>
-    <path id="fspark" d="M0 -10 Q 1.8 -1.8 10 0 Q 1.8 1.8 0 10 Q -1.8 1.8 -10 0 Q -1.8 -1.8 0 -10 Z"/>
-    <path id="fbolt" d="M3 -14 L-7 2 L-1 2 L-5 14 L8 -3 L1 -3 Z"/>
+    <linearGradient id="floorfade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6C343" stop-opacity="0"/>
+      <stop offset="1" stop-color="#F6C343" stop-opacity=".22"/>
+    </linearGradient>
   </defs>
 
   <style>
-    .fcute { font-family: 'Trebuchet MS', 'Verdana', 'Segoe UI', sans-serif; }
-    .fbolt { animation: ffloat 3.8s ease-in-out infinite; }
-    @keyframes ffloat { 0%, 100% { transform: translateY(0); opacity: .7; } 50% { transform: translateY(-7px); opacity: 1; } }
-    .ftw { transform-box: fill-box; transform-origin: center; animation: ftwinkle 2.8s ease-in-out infinite; }
-    @keyframes ftwinkle { 0%, 100% { transform: scale(.6); opacity: .5; } 50% { transform: scale(1); opacity: 1; } }
-    .fflag { animation: fwob 2.8s ease-in-out infinite; }
-    @keyframes fwob { 0%, 100% { transform: skewY(0deg); } 50% { transform: skewY(-3deg); } }
-    @media (prefers-reduced-motion: reduce) { .fbolt, .ftw, .fflag { animation: none; } }
+    .ft { font-family: 'Trebuchet MS', 'Verdana', 'Segoe UI', sans-serif; }
+    .fwave { transform-box: fill-box; transform-origin: 0 50%; animation: fwave 3.2s ease-in-out infinite; }
+    @keyframes fwave { 0%, 100% { transform: skewY(0deg) scaleY(1); } 50% { transform: skewY(-3deg) scaleY(.98); } }
+    @media (prefers-reduced-motion: reduce) { .fwave { animation: none; } }
   </style>
 
   <g clip-path="url(#fclip)">
-    <rect width="1120" height="140" fill="url(#fbg)"/>
-    <g opacity=".9">
-      <path d="M0 120 L180 0 H236 L56 120 Z" fill="#D6001C" opacity=".12"/>
-      <path d="M1120 20 L940 140 H884 L1064 20 Z" fill="#FF6B00" opacity=".12"/>
-    </g>
+    <rect width="1120" height="180" fill="url(#fbg)"/>
 
-    <!-- flags left & right -->
-    <g transform="translate(58, 34)">
-      <path d="M0 74 V2" stroke="#C9A98A" stroke-width="4" stroke-linecap="round"/>
-      <g class="fflag" style="transform-origin: 2px 4px">
-        <rect x="2" y="4" width="60" height="36" rx="4" fill="url(#fcheck)" stroke="#C9A98A" stroke-width="2"/>
-      </g>
+    <!-- perspective floor grid -->
+    <g stroke="#F6C343" stroke-opacity=".16" stroke-width="1.5" fill="none">
+      <path d="M0 150 H1120"/>
+      <path d="M0 164 H1120"/>
+      <path d="M0 179 H1120"/>
+      <path d="M120 146 L-40 180"/><path d="M320 146 L240 180"/><path d="M520 146 L496 180"/>
+      <path d="M600 146 L624 180"/><path d="M800 146 L880 180"/><path d="M1000 146 L1160 180"/>
     </g>
-    <g transform="translate(1062, 34)">
-      <path d="M0 74 V2" stroke="#C9A98A" stroke-width="4" stroke-linecap="round"/>
-      <g class="fflag" style="transform-origin: 2px 4px; animation-delay:1.2s">
-        <rect x="-62" y="4" width="60" height="36" rx="4" fill="url(#fcheck)" stroke="#C9A98A" stroke-width="2"/>
-      </g>
-    </g>
+    <rect x="0" y="140" width="1120" height="40" fill="url(#floorfade)"/>
 
-    <g transform="translate(176, 44)">
-      <g class="fbolt">
-        <use href="#fbolt" fill="#F6C343" transform="scale(.85)"/>
-      </g>
-    </g>
-    <g transform="translate(932, 38)">
-      <g class="fbolt" style="animation-delay:1.3s">
-        <use href="#fbolt" fill="#D6001C" transform="scale(.8)"/>
+    <!-- LEFT: checkered flag on 3D podium -->
+    <g>
+      <ellipse cx="108" cy="146" rx="52" ry="12" fill="#000000" opacity=".45"/>
+      <polygon points="114.5,137.0 92.0,150.0 92.0,158.0 114.5,145.0" fill="#B00514"/>
+<polygon points="69.5,137.0 92.0,150.0 92.0,158.0 69.5,145.0" fill="#FF6B00"/>
+<polygon points="92.0,124.0 114.5,137.0 92.0,150.0 69.5,137.0" fill="#F6C343"/>
+      <rect x="98" y="34" width="8" height="92" fill="url(#pole)"/>
+      <ellipse cx="102" cy="126" rx="10" ry="4" fill="#8A5F35"/>
+      <g class="fwave">
+        <path d="M106 40 H186 V86 H106 Z" fill="url(#fcheck)" transform="skewY(4)"/>
+        <path d="M186 40 L196 46 V86 L186 86 Z" fill="#B00514" opacity=".85"/>
+        <rect x="106" y="40" width="80" height="46" fill="#000000" opacity=".12"/>
       </g>
     </g>
 
-    <text class="fcute" x="560" y="64" text-anchor="middle" font-size="36" font-weight="700" fill="#FFF7E8">Makasih udah mampir!</text>
-    <text class="fcute" x="560" y="100" text-anchor="middle" font-size="17" font-weight="700" fill="#D8C4A8">Semoga harimu menyenangkan — jangan lupa kasih bintang di repo yang kamu suka ya!</text>
-    <text class="fcute" x="560" y="126" text-anchor="middle" font-size="15" font-weight="700" fill="#FF6B00" letter-spacing="2">MM93 · MARC MÁRQUEZ · #93</text>
+    <!-- RIGHT: 3D 93 block -->
+    <g>
+      <ellipse cx="1030" cy="164" rx="66" ry="16" fill="#000000" opacity=".45"/>
+      <polygon points="1104.4,144.0 1042.0,180.0 1042.0,188.0 1104.4,152.0" fill="#5E060B"/>
+<polygon points="979.6,144.0 1042.0,180.0 1042.0,188.0 979.6,152.0" fill="#B00514"/>
+<polygon points="1042.0,108.0 1104.4,144.0 1042.0,180.0 979.6,144.0" fill="#FF9A3D"/>
+      <g transform="translate(0,-8)"><polygon points="1090.5,106.0 1042.0,134.0 1042.0,180.0 1090.5,152.0" fill="#78090F"/>
+<polygon points="993.5,106.0 1042.0,134.0 1042.0,180.0 993.5,152.0" fill="#D6001C"/>
+<polygon points="1042.0,78.0 1090.5,106.0 1042.0,134.0 993.5,106.0" fill="#F6C343"/></g>
+      <g transform="translate(993.5, 98) scale(0.866,1) skewY(30.24)">
+        <text x="28" y="34" font-family="'Trebuchet MS','Verdana',sans-serif" font-size="34" font-weight="700" fill="#FFF3DE" text-anchor="middle">93</text>
+      </g>
+    </g>
+
+    <!-- CENTER: extruded 3D text -->
+    <g>
+      <text x="553.4" y="82.6" font-size="40" font-weight="700" fill="#C91018" text-anchor="middle" class="ft">Makasih udah mampir!</text>
+  <text x="554.5" y="81.5" font-size="40" font-weight="700" fill="#B50D13" text-anchor="middle" class="ft">Makasih udah mampir!</text>
+  <text x="555.6" y="80.4" font-size="40" font-weight="700" fill="#9C0A10" text-anchor="middle" class="ft">Makasih udah mampir!</text>
+  <text x="556.7" y="79.3" font-size="40" font-weight="700" fill="#78090F" text-anchor="middle" class="ft">Makasih udah mampir!</text>
+  <text x="557.8" y="78.2" font-size="40" font-weight="700" fill="#5A070B" text-anchor="middle" class="ft">Makasih udah mampir!</text>
+  <text x="558.9" y="77.1" font-size="40" font-weight="700" fill="#3A0608" text-anchor="middle" class="ft">Makasih udah mampir!</text>
+  <text x="560" y="76" font-size="40" font-weight="700" fill="#FFF3DE" text-anchor="middle" class="ft">Makasih udah mampir!</text>
+      <text class="ft" x="560" y="112" text-anchor="middle" font-size="17" font-weight="700" fill="#D8C4A8">Semoga harimu menyenangkan — jangan lupa bintangin repo yang kamu suka ya!</text>
+      <rect x="424" y="130" width="272" height="3" rx="1.5" fill="url(#fbar)" opacity=".8"/>
+      <text class="ft" x="560" y="152" text-anchor="middle" font-size="15" font-weight="700" fill="#F6C343" letter-spacing="2">MM93 · MARC MÁRQUEZ · #93</text>
+    </g>
   </g>
-  <rect x="1.5" y="1.5" width="1117" height="137" rx="24.5" fill="none" stroke="#4A2E18" stroke-opacity=".95" stroke-width="3"/>
+
+  <rect x="1.5" y="1.5" width="1117" height="177" rx="22.5" fill="none" stroke="#F6C343" stroke-opacity=".45" stroke-width="3"/>
 </svg>
