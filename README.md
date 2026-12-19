@@ -92,5 +92,5 @@ Saya bekerja di bidang **IT support, jaringan, dan infrastruktur server**. Fokus
 <div align="center">
   <img src="./assets/footer.svg" width="100%" alt="Makasih udah mampir!" />
   <br /><br />
-  <img src="https://komarev.com/ghpvc/?username=hentostc06&label=Tamu&color=D6001C&style=for-the-badge" alt="Jumlah tamu profil" />
+  <img src="https://komarev.com/ghpvc/?username=hentostc06-r1&label=Tamu&color=D6001C&style=for-the-badge" alt="Jumlah tamu profil" />
 </div>
