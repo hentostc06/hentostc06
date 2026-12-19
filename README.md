@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/overview-banner.png" alt="Henri Ardianto — IT Support, Network &amp; Server Infrastructure · MM93" width="100%" />
+  <img src="./assets/overview-banner.svg" alt="Henri Ardianto — IT Support, Network &amp; Server Infrastructure · MM93" width="100%" />
 </div>
 
 <div align="center">
