@@ -1,34 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="320" viewBox="0 0 1120 320" role="img" aria-labelledby="title desc">
   <title id="title">Henri Ardianto — IT Support, Network &amp; Server Infrastructure</title>
-  <desc id="desc">Banner gelap bergaya cyber: kucing hitam dengan headset IT support mengetik di laptop, jalur sirkuit menyala, dan teks @hentostc06, Henri Ardianto, IT Support · Network &amp; Server Infrastructure.</desc>
+  <desc id="desc">Banner gelap bertema MotoGP Marc Márquez #93: pembalap dengan helm dan motor balap merah bernomor 93, bendera finish kotak-kotak, garis kecepatan, dan teks @hentostc06, Henri Ardianto, IT Support · Network &amp; Server Infrastructure.</desc>
 
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0B1220"/>
-      <stop offset=".55" stop-color="#0E1B2A"/>
-      <stop offset="1" stop-color="#12253A"/>
+      <stop offset="0" stop-color="#080B10"/>
+      <stop offset=".55" stop-color="#0D1319"/>
+      <stop offset="1" stop-color="#151C25"/>
     </linearGradient>
-    <radialGradient id="glow-cyan" cx=".5" cy=".5" r=".5">
-      <stop offset="0" stop-color="#0EA5E9" stop-opacity=".33"/>
-      <stop offset="1" stop-color="#0EA5E9" stop-opacity="0"/>
+    <radialGradient id="glow-red" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#E4002B" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#E4002B" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow-violet" cx=".5" cy=".5" r=".5">
-      <stop offset="0" stop-color="#8B5CF6" stop-opacity=".3"/>
-      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    <radialGradient id="glow-orange" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FF6B00" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#FF6B00" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow-green" cx=".5" cy=".5" r=".5">
-      <stop offset="0" stop-color="#34D399" stop-opacity=".25"/>
-      <stop offset="1" stop-color="#34D399" stop-opacity="0"/>
+    <radialGradient id="glow-amber" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FBBF24" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#FBBF24" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="ubar" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22D3EE"/>
-      <stop offset="1" stop-color="#8B5CF6"/>
+      <stop offset="0" stop-color="#E4002B"/>
+      <stop offset="1" stop-color="#FF6B00"/>
     </linearGradient>
-    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="4" cy="4" r="2" fill="#1E2C44" opacity=".8"/>
-    </pattern>
     <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
-      <path d="M26 0H0V26" fill="none" stroke="#1B2A44" stroke-width="1"/>
+      <path d="M26 0H0V26" fill="none" stroke="#1B222C" stroke-width="1"/>
+    </pattern>
+    <pattern id="checker" width="20" height="20" patternUnits="userSpaceOnUse">
+      <rect width="20" height="20" fill="#F8FAFC"/>
+      <rect width="10" height="10" fill="#0B0F14"/>
+      <rect x="10" y="10" width="10" height="10" fill="#0B0F14"/>
     </pattern>
     <clipPath id="card-clip">
       <rect width="1120" height="320" rx="28"/>
@@ -44,8 +46,6 @@
   <style>
     .mono { font-family: 'Courier New', 'Consolas', monospace; }
     .bold { font-family: 'Trebuchet MS', 'Verdana', 'Segoe UI', sans-serif; }
-    .eye { transform-box: fill-box; transform-origin: center; animation: blink 5s infinite; }
-    @keyframes blink { 0%, 90%, 100% { transform: scaleY(1); } 94% { transform: scaleY(.1); } }
     .bob { animation: bob 3.6s ease-in-out infinite; }
     @keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
     .tw { transform-box: fill-box; transform-origin: center; animation: twinkle 2.8s ease-in-out infinite; }
@@ -54,177 +54,157 @@
     @keyframes floaty { 0%, 100% { transform: translateY(0); opacity: .7; } 50% { transform: translateY(-9px); opacity: 1; } }
     .cursor { animation: blinkc 1.1s steps(1) infinite; }
     @keyframes blinkc { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    .speed { animation: dash 1.6s linear infinite; }
+    @keyframes dash { to { stroke-dashoffset: -120; } }
+    .flag { animation: wob 2.6s ease-in-out infinite; }
+    @keyframes wob { 0%, 100% { transform: skewY(0deg); } 50% { transform: skewY(-3deg); } }
     @media (prefers-reduced-motion: reduce) {
-      .eye, .bob, .tw, .float, .cursor { animation: none; }
+      .bob, .tw, .float, .cursor, .speed, .flag { animation: none; }
     }
   </style>
 
   <g clip-path="url(#card-clip)">
     <!-- background -->
     <rect width="1120" height="320" fill="url(#bg)"/>
-    <rect x="560" width="560" height="320" fill="url(#grid)" opacity=".55"/>
-    <ellipse cx="1020" cy="30" rx="280" ry="190" fill="url(#glow-cyan)"/>
-    <ellipse cx="120" cy="330" rx="310" ry="160" fill="url(#glow-violet)"/>
-    <ellipse cx="620" cy="330" rx="240" ry="120" fill="url(#glow-green)"/>
-    <rect width="1120" height="320" fill="url(#dots)"/>
+    <rect x="520" width="600" height="320" fill="url(#grid)" opacity=".5"/>
+    <ellipse cx="1010" cy="40" rx="300" ry="200" fill="url(#glow-red)"/>
+    <ellipse cx="120" cy="330" rx="320" ry="170" fill="url(#glow-orange)"/>
+    <ellipse cx="700" cy="330" rx="260" ry="130" fill="url(#glow-amber)"/>
 
-    <!-- circuit cluster with travelling pulse -->
-    <g fill="none" stroke="#2E4A6B" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 9" opacity=".85">
-      <path id="trace" d="M690 32 L736 60 L704 96 L752 128"/>
-    </g>
-    <g fill="#0F1B2A" stroke="#38BDF8" stroke-width="3">
-      <circle cx="690" cy="32" r="5"/>
-      <circle cx="736" cy="60" r="5"/>
-      <circle cx="704" cy="96" r="5"/>
-      <circle cx="752" cy="128" r="5"/>
-    </g>
-    <circle r="4.5" fill="#34D399" filter="url(#glow)" opacity="0">
-      <animateMotion dur="4.2s" repeatCount="indefinite" path="M690 32 L736 60 L704 96 L752 128"/>
-      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.8;1" dur="4.2s" repeatCount="indefinite"/>
-    </circle>
-
-    <!-- cloud top -->
-    <g transform="translate(556, 4)">
-      <g class="cloud" fill="#223350" opacity=".6">
-        <circle cx="26" cy="36" r="18"/>
-        <circle cx="52" cy="26" r="24"/>
-        <circle cx="82" cy="36" r="18"/>
-        <rect x="8" y="34" width="94" height="22" rx="11"/>
-      </g>
+    <!-- diagonal racing stripes -->
+    <g opacity=".14">
+      <path d="M0 300 L240 20 H300 L60 300 Z" fill="#E4002B"/>
+      <path d="M70 300 L310 20 H340 L100 300 Z" fill="#FF6B00"/>
     </g>
 
-    <!-- sparkles & bolts -->
-    <g transform="translate(646, 50)"><g class="tw"><use href="#sparkle" fill="#38BDF8"/></g></g>
-    <g transform="translate(598, 238)"><g class="tw" style="animation-delay:.9s"><use href="#sparkle" fill="#A78BFA" transform="scale(.85)"/></g></g>
-    <g transform="translate(1070, 176)"><g class="tw" style="animation-delay:1.5s"><use href="#sparkle" fill="#FBBF24" transform="scale(.95)"/></g></g>
-    <g transform="translate(760, 44)"><g class="tw" style="animation-delay:.5s"><use href="#sparkle" fill="#34D399" transform="scale(.75)"/></g></g>
+    <!-- checkered edge -->
+    <rect x="0" y="0" width="14" height="320" fill="url(#checker)" opacity=".55"/>
+    <rect x="1106" y="0" width="14" height="320" fill="url(#checker)" opacity=".35"/>
+
+    <!-- giant 93 watermark -->
+    <text class="bold" x="1086" y="214" font-size="250" font-weight="700" fill="#E4002B" opacity=".14" text-anchor="end" letter-spacing="-10">93</text>
+
+    <!-- speed lines behind rider -->
+    <g stroke-linecap="round" fill="none" opacity=".85">
+      <path class="speed" d="M600 244 H716" stroke="#E4002B" stroke-width="6" stroke-dasharray="34 86"/>
+      <path class="speed" style="animation-delay:.4s" d="M566 268 H720" stroke="#FF6B00" stroke-width="5" stroke-dasharray="18 90"/>
+      <path class="speed" style="animation-delay:.8s" d="M636 292 H712" stroke="#FBBF24" stroke-width="4" stroke-dasharray="26 84"/>
+    </g>
+
+    <!-- sparkles -->
+    <g transform="translate(646, 50)"><g class="tw"><use href="#sparkle" fill="#FF6B00"/></g></g>
+    <g transform="translate(770, 46)"><g class="tw" style="animation-delay:.5s"><use href="#sparkle" fill="#E4002B" transform="scale(.75)"/></g></g>
 
     <!-- left text block -->
-    <rect x="64" y="44" width="206" height="42" rx="21" fill="#0F1B2A" stroke="#38BDF8" stroke-width="2.5"/>
-    <g transform="translate(90, 65)"><use href="#sparkle" fill="#34D399" transform="scale(.55)"/></g>
-    <text class="mono" x="108" y="72" font-size="21" font-weight="700" fill="#7DD3FC" letter-spacing=".5">@hentostc06</text>
+    <rect x="64" y="44" width="206" height="42" rx="21" fill="#111820" stroke="#FF6B00" stroke-width="2.5"/>
+    <g transform="translate(90, 65)"><use href="#sparkle" fill="#E4002B" transform="scale(.55)"/></g>
+    <text class="mono" x="108" y="72" font-size="21" font-weight="700" fill="#FFB27A" letter-spacing=".5">@hentostc06</text>
 
-    <text class="bold" x="64" y="162" font-size="78" font-weight="700" fill="#F1F5F9" letter-spacing="-1" filter="url(#glow)">Henri Ardianto</text>
-    <rect id="cursor" class="cursor" x="598" y="110" width="15" height="54" rx="3" fill="#34D399" filter="url(#glow)"/>
-    <rect x="64" y="174" width="536" height="9" rx="4.5" fill="url(#ubar)" opacity=".9"/>
-    <text class="bold" x="66" y="220" font-size="25" font-weight="700" fill="#94A3B8">IT Support · Network &amp; Server Infrastructure</text>
+    <text class="bold" x="64" y="162" font-size="78" font-weight="700" fill="#F8FAFC" letter-spacing="-1" filter="url(#glow)">Henri Ardianto</text>
+    <rect x="64" y="174" width="536" height="9" rx="4.5" fill="url(#ubar)" opacity=".95"/>
+    <text class="bold" x="66" y="220" font-size="25" font-weight="700" fill="#9AA7B4">IT Support · Network &amp; Server Infrastructure</text>
 
     <!-- chips -->
     <g font-size="20" font-weight="700">
-      <rect x="64" y="246" width="142" height="42" rx="21" fill="#101C2C" stroke="#34D399" stroke-width="2.5"/>
-      <g fill="none" stroke="#34D399" stroke-width="3" stroke-linecap="round">
+      <rect x="64" y="246" width="142" height="42" rx="21" fill="#12191F" stroke="#FF6B00" stroke-width="2.5"/>
+      <g fill="none" stroke="#FF6B00" stroke-width="3" stroke-linecap="round">
         <circle cx="89" cy="267" r="6"/>
         <path d="M89 255v4 M89 275v4 M77 267h4 M97 267h4 M80.5 258.5l2.8 2.8 M94.7 272.7l2.8 2.8 M97.5 258.5l-2.8 2.8 M83.3 272.7l-2.8 2.8"/>
       </g>
-      <circle cx="89" cy="267" r="2" fill="#34D399"/>
-      <text class="bold" x="109" y="274" fill="#A7F3D0">Ngoprek</text>
+      <circle cx="89" cy="267" r="2" fill="#FF6B00"/>
+      <text class="bold" x="109" y="274" fill="#FFD3B0">Ngoprek</text>
 
-      <rect x="218" y="246" width="148" height="42" rx="21" fill="#101C2C" stroke="#38BDF8" stroke-width="2.5"/>
-      <g fill="none" stroke="#38BDF8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="218" y="246" width="148" height="42" rx="21" fill="#12191F" stroke="#E4002B" stroke-width="2.5"/>
+      <g fill="none" stroke="#E4002B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
         <path d="M236 262l-6 5 6 5 M250 262l6 5-6 5 M246 258l-6 18"/>
       </g>
-      <text class="bold" x="265" y="274" fill="#BAE6FD">Ngoding</text>
+      <text class="bold" x="265" y="274" fill="#FFB3BF">Ngoding</text>
 
-      <rect x="378" y="246" width="136" height="42" rx="21" fill="#101C2C" stroke="#FBBF24" stroke-width="2.5"/>
+      <rect x="378" y="246" width="136" height="42" rx="21" fill="#12191F" stroke="#FBBF24" stroke-width="2.5"/>
       <g stroke="#FBBF24" stroke-linecap="round" stroke-linejoin="round" fill="none">
-        <path d="M393 263h15v6a4.5 4.5 0 0 1-4.5 4.5h-6a4.5 4.5 0 0 1-4.5-4.5z" fill="#0F1B2A" stroke-width="3"/>
+        <path d="M393 263h15v6a4.5 4.5 0 0 1-4.5 4.5h-6a4.5 4.5 0 0 1-4.5-4.5z" fill="#12191F" stroke-width="3"/>
         <path d="M408 265q6 0 6 4 0 4-6 4" stroke-width="3"/>
         <path d="M397 258q2-3 0-5 M403 258q2-3 0-5" stroke-width="2.6" opacity=".85"/>
       </g>
       <text class="bold" x="423" y="274" fill="#FDE68A">Ngopi</text>
     </g>
 
-    <!-- mascot: dark floor glow -->
-    <g fill="#16202E" opacity=".9">
-      <circle cx="802" cy="290" r="24"/>
-      <circle cx="840" cy="278" r="32"/>
-      <circle cx="892" cy="270" r="40"/>
-      <circle cx="946" cy="276" r="34"/>
-      <circle cx="990" cy="288" r="26"/>
-      <rect x="780" y="288" width="236" height="34" rx="17"/>
+    <!-- MM93 badge -->
+    <g transform="translate(846, 20)">
+      <rect width="196" height="46" rx="23" fill="#D6001C" stroke="#FF6B00" stroke-width="2.5"/>
+      <text class="bold" x="98" y="31" font-size="21" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="1">MM93 · #93</text>
     </g>
 
-    <!-- tail -->
-    <g fill="none" stroke-linecap="round">
-      <animateTransform attributeName="transform" type="rotate" values="-7 962 268;7 962 268;-7 962 268" dur="2.8s" repeatCount="indefinite"/>
-      <path d="M962 268 C 1020 276 1046 236 1028 204" stroke="#56719A" stroke-width="24"/>
-      <path d="M962 268 C 1020 276 1046 236 1028 204" stroke="#232F45" stroke-width="13"/>
+    <!-- ground -->
+    <ellipse cx="912" cy="294" rx="190" ry="16" fill="#000000" opacity=".55"/>
+
+    <!-- rear wheel -->
+    <g>
+      <circle cx="848" cy="250" r="44" fill="#0C1117" stroke="#242E3A" stroke-width="14"/>
+      <circle cx="848" cy="250" r="30" fill="none" stroke="#E4002B" stroke-width="5"/>
+      <circle cx="848" cy="250" r="12" fill="none" stroke="#FF6B00" stroke-width="4"/>
+    </g>
+    <!-- front wheel -->
+    <g>
+      <circle cx="1006" cy="250" r="44" fill="#0C1117" stroke="#242E3A" stroke-width="14"/>
+      <circle cx="1006" cy="250" r="30" fill="none" stroke="#E4002B" stroke-width="5"/>
+      <circle cx="1006" cy="250" r="12" fill="none" stroke="#FF6B00" stroke-width="4"/>
     </g>
 
-    <!-- body -->
-    <ellipse cx="900" cy="252" rx="74" ry="52" fill="#232F45" stroke="#56719A" stroke-width="6"/>
+    <!-- swingarm + forks -->
+    <path d="M878 250 L916 222" stroke="#7C8794" stroke-width="8" stroke-linecap="round"/>
+    <path d="M1004 214 L992 250" stroke="#7C8794" stroke-width="7" stroke-linecap="round"/>
 
-    <!-- ears -->
-    <g stroke="#56719A" stroke-width="6" stroke-linejoin="round" fill="#232F45">
-      <path d="M842 130 L834 62 Q 834 50 845 56 L886 90 Z"/>
-      <path d="M958 130 L966 62 Q 966 50 955 56 L914 90 Z"/>
-    </g>
-    <path d="M850 114 L846 76 L872 94 Z" fill="#3E4E75"/>
-    <path d="M950 114 L954 76 L928 94 Z" fill="#3E4E75"/>
+    <!-- exhaust -->
+    <path d="M900 236 L880 240 L878 254 L902 250 Z" fill="#8A96A3" stroke="#48525E" stroke-width="3"/>
 
-    <!-- head -->
-    <ellipse cx="900" cy="158" rx="88" ry="72" fill="#232F45" stroke="#56719A" stroke-width="6"/>
-    <g stroke="#4E648C" stroke-width="5" stroke-linecap="round" opacity=".9">
-      <path d="M888 103 L890 114"/>
-      <path d="M900 100 L900 113"/>
-      <path d="M912 103 L910 114"/>
-    </g>
-
-    <!-- headset (IT support mode) -->
-    <path d="M838 132 Q 900 52 962 132" fill="none" stroke="#0F1B2A" stroke-width="12" stroke-linecap="round"/>
-    <path d="M838 132 Q 900 52 962 132" fill="none" stroke="#38BDF8" stroke-width="4" stroke-linecap="round" opacity=".9"/>
-    <rect x="814" y="122" width="28" height="52" rx="13" fill="#0F1B2A" stroke="#38BDF8" stroke-width="3.5"/>
-    <rect x="958" y="122" width="28" height="52" rx="13" fill="#0F1B2A" stroke="#38BDF8" stroke-width="3.5"/>
-    <path d="M972 174 Q 976 202 946 206" fill="none" stroke="#0F1B2A" stroke-width="8" stroke-linecap="round"/>
-    <path d="M972 174 Q 976 202 946 206" fill="none" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/>
-    <circle cx="943" cy="206" r="7" fill="#34D399" stroke="#0F1B2A" stroke-width="3" filter="url(#glow)"/>
-
-    <!-- face -->
-    <g class="eye">
-      <ellipse cx="870" cy="160" rx="9.5" ry="12.5" fill="#4ADE80" filter="url(#glow)"/>
-      <circle cx="867" cy="155.5" r="3.2" fill="#ECFDF5"/>
-    </g>
-    <g class="eye">
-      <ellipse cx="930" cy="160" rx="9.5" ry="12.5" fill="#4ADE80" filter="url(#glow)"/>
-      <circle cx="927" cy="155.5" r="3.2" fill="#ECFDF5"/>
-    </g>
-    <path d="M894 171 Q 900 166 906 171 Q 900 179 894 171 Z" fill="#7FA8D9"/>
-    <path d="M900 179 Q 892 190 884 182 M900 179 Q 908 190 916 182" fill="none" stroke="#94A3B8" stroke-width="4.5" stroke-linecap="round"/>
-    <g fill="none" stroke="#94A3B8" stroke-width="3.5" stroke-linecap="round" opacity=".65">
-      <path d="M826 158 L800 150 M824 170 L798 170 M826 182 L801 190"/>
-      <path d="M974 158 L1000 150 M976 170 L1002 170 M974 182 L999 190"/>
-    </g>
-
-    <!-- laptop -->
-    <rect x="822" y="222" width="156" height="78" rx="16" fill="#16202E" stroke="#38BDF8" stroke-width="6"/>
-    <g stroke="#34D399" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" filter="url(#glow)">
-      <path d="M886 252 l-11 11 11 11 M914 252 l11 11-11 11 M906 246 l-12 34"/>
-    </g>
-    <rect x="804" y="298" width="192" height="16" rx="8" fill="#1B2839" stroke="#56719A" stroke-width="6"/>
-    <circle cx="845" cy="224" r="13" fill="#232F45" stroke="#56719A" stroke-width="6"/>
-    <circle cx="955" cy="224" r="13" fill="#232F45" stroke="#56719A" stroke-width="6"/>
-
-    <!-- speech bubble -->
-    <g transform="translate(1000, 16)">
-      <g class="bob">
-        <path d="M18 50 Q 12 66 6 78 Q 28 72 44 54 Z" fill="#0F1B2A" stroke="#38BDF8" stroke-width="5" stroke-linejoin="round"/>
-        <rect width="96" height="52" rx="18" fill="#0F1B2A" stroke="#38BDF8" stroke-width="5"/>
-        <text class="mono" x="48" y="35" font-size="24" font-weight="700" fill="#7DD3FC" text-anchor="middle">halo!</text>
+    <!-- checkered flag on tail -->
+    <g transform="translate(846, 136)">
+      <path d="M0 58 V-2" stroke="#94A3B8" stroke-width="4" stroke-linecap="round"/>
+      <g class="flag" style="transform-origin: 2px 2px">
+        <rect x="2" y="2" width="76" height="46" rx="5" fill="url(#checker)" stroke="#94A3B8" stroke-width="2.5"/>
       </g>
     </g>
 
+    <!-- fairing -->
+    <path d="M902 206 Q 936 182 984 186 L 1020 196 Q 1040 210 1024 228 Q 1008 244 966 246 L 916 248 Q 888 244 894 222 Z" fill="#D6001C" stroke="#FF6B00" stroke-width="3"/>
+    <!-- windscreen -->
+    <path d="M996 188 Q 1020 184 1026 198 L 1000 202 Z" fill="#131C26" stroke="#FF6B00" stroke-width="3"/>
+    <!-- number plate -->
+    <rect x="928" y="206" width="54" height="32" rx="9" fill="#F8FAFC"/>
+    <text class="bold" x="955" y="230" font-size="24" font-weight="700" fill="#0B0F14" text-anchor="middle">93</text>
+    <!-- tail -->
+    <path d="M894 200 Q 872 196 862 210 L 890 216 Z" fill="#B00018" stroke="#FF6B00" stroke-width="2.5"/>
+
+    <!-- rider -->
+    <g>
+      <!-- leg -->
+      <path d="M900 208 L916 230 L884 242" fill="none" stroke="#C1121F" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="872" y="238" width="24" height="13" rx="6" fill="#0E141B" stroke="#FF6B00" stroke-width="2.5"/>
+      <!-- torso -->
+      <path d="M900 200 L940 162" fill="none" stroke="#C1121F" stroke-width="36" stroke-linecap="round"/>
+      <path d="M908 196 L936 168" fill="none" stroke="#FF6B00" stroke-width="6" stroke-linecap="round" opacity=".85"/>
+      <!-- arm -->
+      <path d="M940 168 L996 192" fill="none" stroke="#C1121F" stroke-width="14" stroke-linecap="round"/>
+      <circle cx="998" cy="194" r="9" fill="#0E141B" stroke="#FF6B00" stroke-width="2.5"/>
+      <!-- helmet -->
+      <circle cx="950" cy="140" r="26" fill="#141B24" stroke="#E4002B" stroke-width="4"/>
+      <path d="M952 138 Q 970 136 976 147 Q 966 156 954 153 Z" fill="#FBBF24"/>
+      <path d="M928 132 Q 940 116 960 118" fill="none" stroke="#FF6B00" stroke-width="5" stroke-linecap="round"/>
+    </g>
+
     <!-- floating bolts -->
-    <g transform="translate(778, 96)">
+    <g transform="translate(792, 100)">
       <g class="float">
         <use href="#bolt" fill="#FBBF24" transform="scale(.9)"/>
       </g>
     </g>
-    <g transform="translate(1084, 112)">
+    <g transform="translate(1080, 100)">
       <g class="float" style="animation-delay:1.4s">
-        <use href="#bolt" fill="#38BDF8" transform="scale(.75)"/>
+        <use href="#bolt" fill="#FF6B00" transform="scale(.75)"/>
       </g>
     </g>
   </g>
 
-  <rect x="1.5" y="1.5" width="1117" height="317" rx="26.5" fill="none" stroke="#2E4059" stroke-opacity=".9" stroke-width="3"/>
+  <rect x="1.5" y="1.5" width="1117" height="317" rx="26.5" fill="none" stroke="#3A2A22" stroke-opacity=".95" stroke-width="3"/>
 </svg>

@@ -9,10 +9,13 @@
 Suka ngoprek jaringan, ngerawat server Linux, dan bikin web app yang bikin kerjaan jadi lebih gampang.
 Kalau jaringan lagi ngambek atau server susah tidur… tenang, ada aku! 😎
 
-<a href="https://henri-ardianto.my.id"><img src="https://img.shields.io/badge/Website-henri--ardianto.my.id-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-<a href="mailto:hentostc06@gmail.com"><img src="https://img.shields.io/badge/Email-hentostc06@gmail.com-F59E0B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://github.com/hentostc06/henri-portofolio"><img src="https://img.shields.io/badge/Portofolio-henri--portofolio-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Portofolio" /></a>
-<a href="https://github.com/hentostc06?tab=repositories"><img src="https://img.shields.io/badge/Repositori-hentostc06-10B981?style=for-the-badge&logo=github&logoColor=white" alt="Semua repositori" /></a>
+Fans garis keras **Marc Márquez #93** 🏁 — gas pol, berani ambil *lean angle*, dan selalu bangkit walau udah jatuh.
+
+<a href="https://henri-ardianto.my.id"><img src="https://img.shields.io/badge/Website-henri--ardianto.my.id-E4002B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+<a href="mailto:hentostc06@gmail.com"><img src="https://img.shields.io/badge/Email-hentostc06@gmail.com-FF6B00?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/hentostc06/henri-portofolio"><img src="https://img.shields.io/badge/Portofolio-henri--portofolio-D6001C?style=for-the-badge&logo=github&logoColor=white" alt="Portofolio" /></a>
+<a href="https://github.com/hentostc06?tab=repositories"><img src="https://img.shields.io/badge/Repositori-hentostc06-FF6B00?style=for-the-badge&logo=github&logoColor=white" alt="Semua repositori" /></a>
+<a href="https://www.motogp.com/en/riders/marc-marquez"><img src="https://img.shields.io/badge/MM93-Marc%20M%C3%A1rquez-D6001C?style=for-the-badge&logoColor=white" alt="MM93 Marc Márquez" /></a>
 
 </div>
 
@@ -24,7 +27,7 @@ Saya bekerja di bidang **IT support, jaringan, dan infrastruktur server**. Fokus
 
 > 💬 Butuh bantuan IT atau mau ngobrol soal jaringan & server? Sapa aja, aku ramah kok! 😎
 
-## 🧸 Proyek andalan
+## 🏍️ Proyek andalan
 
 | 🧰 [HenryTools](https://github.com/hentostc06/henrytools) | 📋 [Absensi Digital](https://github.com/hentostc06/Absensi-Digital-SMA-Muhammadiyah-2-Kota-Tangerang) | 📚 [Course LMS](https://github.com/hentostc06/course-lms) |
 |:---:|:---:|:---:|
@@ -36,29 +39,37 @@ Saya bekerja di bidang **IT support, jaringan, dan infrastruktur server**. Fokus
 
 **🌐 Jaringan**
 
-![LAN](https://img.shields.io/badge/LAN-0F1B2A?style=for-the-badge&logoColor=34D399)
-![VLAN](https://img.shields.io/badge/VLAN-0F1B2A?style=for-the-badge&logoColor=34D399)
-![MikroTik](https://img.shields.io/badge/MikroTik-0F1B2A?style=for-the-badge&logo=mikrotik&logoColor=34D399)
-![Ruijie](https://img.shields.io/badge/Ruijie-0F1B2A?style=for-the-badge&logoColor=34D399)
-![WireGuard](https://img.shields.io/badge/WireGuard-0F1B2A?style=for-the-badge&logo=wireguard&logoColor=34D399)
+![LAN](https://img.shields.io/badge/LAN-12191F?style=for-the-badge&logoColor=FF6B00)
+![VLAN](https://img.shields.io/badge/VLAN-12191F?style=for-the-badge&logoColor=FF6B00)
+![MikroTik](https://img.shields.io/badge/MikroTik-12191F?style=for-the-badge&logo=mikrotik&logoColor=FF6B00)
+![Ruijie](https://img.shields.io/badge/Ruijie-12191F?style=for-the-badge&logoColor=FF6B00)
+![WireGuard](https://img.shields.io/badge/WireGuard-12191F?style=for-the-badge&logo=wireguard&logoColor=FF6B00)
 
 **🐧 Server**
 
-![Linux](https://img.shields.io/badge/Linux-0F1B2A?style=for-the-badge&logo=linux&logoColor=38BDF8)
-![Docker](https://img.shields.io/badge/Docker-0F1B2A?style=for-the-badge&logo=docker&logoColor=38BDF8)
-![Nginx](https://img.shields.io/badge/Nginx-0F1B2A?style=for-the-badge&logo=nginx&logoColor=38BDF8)
-![Samba](https://img.shields.io/badge/Samba-0F1B2A?style=for-the-badge&logoColor=38BDF8)
-![Nextcloud](https://img.shields.io/badge/Nextcloud-0F1B2A?style=for-the-badge&logo=nextcloud&logoColor=38BDF8)
-![rsync](https://img.shields.io/badge/rsync-0F1B2A?style=for-the-badge&logoColor=38BDF8)
+![Linux](https://img.shields.io/badge/Linux-12191F?style=for-the-badge&logo=linux&logoColor=E4002B)
+![Docker](https://img.shields.io/badge/Docker-12191F?style=for-the-badge&logo=docker&logoColor=E4002B)
+![Nginx](https://img.shields.io/badge/Nginx-12191F?style=for-the-badge&logo=nginx&logoColor=E4002B)
+![Samba](https://img.shields.io/badge/Samba-12191F?style=for-the-badge&logoColor=E4002B)
+![Nextcloud](https://img.shields.io/badge/Nextcloud-12191F?style=for-the-badge&logo=nextcloud&logoColor=E4002B)
+![rsync](https://img.shields.io/badge/rsync-12191F?style=for-the-badge&logoColor=E4002B)
 
 **💻 Pengembangan web**
 
-![Laravel](https://img.shields.io/badge/Laravel-0F1B2A?style=for-the-badge&logo=laravel&logoColor=A78BFA)
-![Vue](https://img.shields.io/badge/Vue-0F1B2A?style=for-the-badge&logo=vuedotjs&logoColor=A78BFA)
-![Next.js](https://img.shields.io/badge/Next.js-0F1B2A?style=for-the-badge&logo=nextdotjs&logoColor=A78BFA)
-![TypeScript](https://img.shields.io/badge/TypeScript-0F1B2A?style=for-the-badge&logo=typescript&logoColor=A78BFA)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F1B2A?style=for-the-badge&logo=postgresql&logoColor=A78BFA)
-![MySQL](https://img.shields.io/badge/MySQL-0F1B2A?style=for-the-badge&logo=mysql&logoColor=A78BFA)
+![Laravel](https://img.shields.io/badge/Laravel-12191F?style=for-the-badge&logo=laravel&logoColor=FF6B00)
+![Vue](https://img.shields.io/badge/Vue-12191F?style=for-the-badge&logo=vuedotjs&logoColor=FF6B00)
+![Next.js](https://img.shields.io/badge/Next.js-12191F?style=for-the-badge&logo=nextdotjs&logoColor=FF6B00)
+![TypeScript](https://img.shields.io/badge/TypeScript-12191F?style=for-the-badge&logo=typescript&logoColor=FF6B00)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-12191F?style=for-the-badge&logo=postgresql&logoColor=FF6B00)
+![MySQL](https://img.shields.io/badge/MySQL-12191F?style=for-the-badge&logo=mysql&logoColor=FF6B00)
+
+## 🏁 MM93 Corner
+
+> Gas terus, jangan takut *lean angle*.
+
+- 🥇 **Marc Márquez · #93** — 10 gelar juara dunia, dikenal nekat, agresif, dan nggak pernah setengah hati.
+- 🧠 Prinsip yang aku bawa ke kerjaan IT: kalau mau cepat, harus presisi; kalau jatuh, langsung berdiri dan gas lagi.
+- 🔥 Warna merah–oranye di profil ini buat hormat ke sang *Ant of Cervera*.
 
 ## 👾 Aktivitas GitHub
 
@@ -71,8 +82,8 @@ Saya bekerja di bidang **IT support, jaringan, dan infrastruktur server**. Fokus
 
 <br /><br />
 
-<img width="439" height="155" alt="Statistik GitHub hentostc06" src="https://github-readme-stats.vercel.app/api?username=hentostc06&show_icons=true&hide_title=true&hide_border=true&border_radius=22&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0&icon_color=34D399&ring_color=22D3EE&rank_icon=github" />
-&nbsp;<img width="281" height="155" alt="Bahasa pemrograman yang paling sering dipakai" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hentostc06&layout=compact&hide_border=true&border_radius=22&bg_color=0F172A&title_color=34D399&text_color=E2E8F0&langs_count=6" />
+<img width="439" height="155" alt="Statistik GitHub hentostc06" src="https://github-readme-stats.vercel.app/api?username=hentostc06&show_icons=true&hide_title=true&hide_border=true&border_radius=22&bg_color=0D1319&title_color=FF6B00&text_color=E2E8F0&icon_color=E4002B&ring_color=FBBF24&rank_icon=github" />
+&nbsp;<img width="281" height="155" alt="Bahasa pemrograman yang paling sering dipakai" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hentostc06&layout=compact&hide_border=true&border_radius=22&bg_color=0D1319&title_color=FF6B00&text_color=E2E8F0&langs_count=6" />
 
 </div>
 
@@ -81,5 +92,5 @@ Saya bekerja di bidang **IT support, jaringan, dan infrastruktur server**. Fokus
 <div align="center">
   <img src="./assets/footer.svg" width="100%" alt="Makasih udah mampir!" />
   <br /><br />
-  <img src="https://komarev.com/ghpvc/?username=hentostc06&label=Tamu&color=22D3EE&style=for-the-badge" alt="Jumlah tamu profil" />
+  <img src="https://komarev.com/ghpvc/?username=hentostc06&label=Tamu&color=E4002B&style=for-the-badge" alt="Jumlah tamu profil" />
 </div>
