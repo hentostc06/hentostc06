@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="36" viewBox="0 0 1120 36" role="img" aria-label="Pembatas dekoratif bergaya garis start MotoGP">
   <defs>
     <linearGradient id="dline" gradientUnits="userSpaceOnUse" x1="40" y1="18" x2="1080" y2="18">
-      <stop offset="0" stop-color="#E4002B"/>
+      <stop offset="0" stop-color="#D6001C"/>
       <stop offset=".5" stop-color="#FF6B00"/>
-      <stop offset="1" stop-color="#FBBF24"/>
+      <stop offset="1" stop-color="#F6C343"/>
     </linearGradient>
     <pattern id="dcheck" width="12" height="12" patternUnits="userSpaceOnUse">
-      <rect width="12" height="12" fill="#F8FAFC"/>
+      <rect width="12" height="12" fill="#FFF7E8"/>
       <rect width="6" height="6" fill="#0B0F14"/>
       <rect x="6" y="6" width="6" height="6" fill="#0B0F14"/>
     </pattern>
@@ -16,7 +16,7 @@
   <rect x="500" y="8" width="20" height="20" rx="4" fill="url(#dcheck)"/>
   <rect x="600" y="8" width="20" height="20" rx="4" fill="url(#dcheck)"/>
   <g transform="translate(560, 18)">
-    <circle r="17" fill="#0D1319" stroke="#E4002B" stroke-width="3"/>
-    <text x="0" y="7" font-family="'Trebuchet MS', 'Verdana', sans-serif" font-size="18" font-weight="700" fill="#F8FAFC" text-anchor="middle">93</text>
+    <circle r="17" fill="#120D09" stroke="#D6001C" stroke-width="3"/>
+    <text x="0" y="7" font-family="'Trebuchet MS', 'Verdana', sans-serif" font-size="18" font-weight="700" fill="#FFF7E8" text-anchor="middle">93</text>
   </g>
 </svg>

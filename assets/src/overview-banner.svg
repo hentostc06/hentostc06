@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="460" viewBox="0 0 1120 460" role="img" aria-labelledby="title desc">
+  <title id="title">Henri Ardianto — IT Support, Network &amp; Server Infrastructure</title>
+  <desc id="desc">Banner gelap bertema MM93 dengan gradasi merah, oranye, dan gold: foto siluet pembalap berteriak dengan tulisan WE MADE HISTORY, bendera finish kotak-kotak, dan teks @hentostc06, Henri Ardianto, IT Support · Network &amp; Server Infrastructure.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090706"/>
+      <stop offset=".55" stop-color="#130D09"/>
+      <stop offset="1" stop-color="#221108"/>
+    </linearGradient>
+    <linearGradient id="ubar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D6001C"/>
+      <stop offset=".45" stop-color="#FF6B00"/>
+      <stop offset="1" stop-color="#F6C343"/>
+    </linearGradient>
+    <linearGradient id="goldbar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFE9A8"/>
+      <stop offset=".5" stop-color="#F6C343"/>
+      <stop offset="1" stop-color="#FF6B00"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D6001C"/>
+      <stop offset=".6" stop-color="#B00514"/>
+      <stop offset="1" stop-color="#7A0A10"/>
+    </linearGradient>
+    <radialGradient id="glow-gold" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#F6C343" stop-opacity=".30"/>
+      <stop offset="1" stop-color="#F6C343" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-red" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#D6001C" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#D6001C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-orange" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FF6B00" stop-opacity=".30"/>
+      <stop offset="1" stop-color="#FF6B00" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0H0V26" fill="none" stroke="#2A1D12" stroke-width="1"/>
+    </pattern>
+    <pattern id="checker" width="20" height="20" patternUnits="userSpaceOnUse">
+      <rect width="20" height="20" fill="#F6C343"/>
+      <rect width="10" height="10" fill="#0B0806"/>
+      <rect x="10" y="10" width="10" height="10" fill="#0B0806"/>
+    </pattern>
+    <clipPath id="card-clip">
+      <rect width="1120" height="460" rx="26"/>
+    </clipPath>
+    <!-- photo mask: fades into background on the left and bottom -->
+    <linearGradient id="mfade" x1="600" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#000"/>
+      <stop offset=".55" stop-color="#8C8C8C"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <mask id="photmask" maskUnits="userSpaceOnUse" x="0" y="0" width="1120" height="460">
+      <rect x="600" y="0" width="520" height="460" fill="url(#mfade)"/>
+    </mask>
+    <linearGradient id="phototint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090706" stop-opacity=".9"/>
+      <stop offset=".35" stop-color="#090706" stop-opacity="0"/>
+      <stop offset="1" stop-color="#B00514" stop-opacity=".28"/>
+    </linearGradient>
+    <path id="sparkle" d="M0 -13 Q 2.4 -2.4 13 0 Q 2.4 2.4 0 13 Q -2.4 2.4 -13 0 Q -2.4 -2.4 0 -13 Z"/>
+    <path id="bolt" d="M3 -14 L-7 2 L-1 2 L-5 14 L8 -3 L1 -3 Z"/>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <style>
+    .mono { font-family: 'Courier New', 'Consolas', monospace; }
+    .bold { font-family: 'Trebuchet MS', 'Verdana', 'Segoe UI', sans-serif; }
+  </style>
+
+  <g clip-path="url(#card-clip)">
+    <!-- background -->
+    <rect width="1120" height="460" fill="url(#bg)"/>
+    <rect x="0" width="700" height="460" fill="url(#grid)" opacity=".45"/>
+    <ellipse cx="980" cy="30" rx="340" ry="240" fill="url(#glow-gold)"/>
+    <ellipse cx="120" cy="470" rx="360" ry="200" fill="url(#glow-orange)"/>
+    <ellipse cx="470" cy="470" rx="280" ry="170" fill="url(#glow-red)"/>
+
+    <!-- diagonal racing stripes -->
+    <g opacity=".16">
+      <path d="M0 440 L300 20 H360 L60 440 Z" fill="#D6001C"/>
+      <path d="M80 440 L380 20 H415 L115 440 Z" fill="#FF6B00"/>
+      <path d="M170 440 L470 20 H486 L186 440 Z" fill="#F6C343" opacity=".6"/>
+    </g>
+
+    <!-- checkered edges -->
+    <rect x="0" y="0" width="14" height="460" fill="url(#checker)" opacity=".5"/>
+    <rect x="1106" y="0" width="14" height="460" fill="url(#checker)" opacity=".4"/>
+
+    <!-- hero photo -->
+    <g mask="url(#photmask)">
+      <image href="mm93-hero.jpg" x="600" y="-10" width="530" height="510" preserveAspectRatio="xMidYMid slice"/>
+      <rect x="600" y="0" width="520" height="460" fill="url(#phototint)"/>
+    </g>
+
+    <!-- giant 93 watermark -->
+    <text class="bold" x="1088" y="435" font-size="190" font-weight="700" fill="#F6C343" opacity=".13" text-anchor="end" letter-spacing="-8">93</text>
+
+    <!-- top hairline -->
+    <rect x="0" y="0" width="1120" height="6" fill="url(#ubar)"/>
+
+    <!-- handle pill -->
+    <rect x="64" y="44" width="212" height="44" rx="22" fill="#140E0A" stroke="#F6C343" stroke-width="2.5"/>
+    <g transform="translate(90, 66)"><use href="#sparkle" fill="#FF6B00" transform="scale(.55)"/></g>
+    <text class="mono" x="109" y="73" font-size="21" font-weight="700" fill="#FFD98A" letter-spacing=".5">@hentostc06</text>
+
+    <!-- name + underline -->
+    <text class="bold" x="64" y="188" font-size="80" font-weight="700" fill="#FFF7E8" letter-spacing="-1" filter="url(#glow)">Henri Ardianto</text>
+    <rect x="64" y="204" width="568" height="10" rx="5" fill="url(#ubar)"/>
+    <text class="bold" x="66" y="252" font-size="26" font-weight="700" fill="#D8C4A8">IT Support · Network &amp; Server Infrastructure</text>
+
+    <!-- chips -->
+    <g font-size="20" font-weight="700">
+      <rect x="64" y="282" width="146" height="44" rx="22" fill="#150E09" stroke="#FF6B00" stroke-width="2.5"/>
+      <g fill="none" stroke="#FF6B00" stroke-width="3" stroke-linecap="round">
+        <circle cx="90" cy="304" r="6"/>
+        <path d="M90 292v4 M90 312v4 M78 304h4 M98 304h4 M81.5 295.5l2.8 2.8 M95.7 309.7l2.8 2.8 M98.5 295.5l-2.8 2.8 M84.3 309.7l-2.8 2.8"/>
+      </g>
+      <circle cx="90" cy="304" r="2" fill="#FF6B00"/>
+      <text class="bold" x="110" y="311" fill="#FFD3B0">Ngoprek</text>
+
+      <rect x="224" y="282" width="152" height="44" rx="22" fill="#150E09" stroke="#D6001C" stroke-width="2.5"/>
+      <g fill="none" stroke="#D6001C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M240 298l-6 5 6 5 M254 298l6 5-6 5 M250 294l-6 18"/>
+      </g>
+      <text class="bold" x="269" y="311" fill="#FFB3BF">Ngoding</text>
+
+      <rect x="390" y="282" width="142" height="44" rx="22" fill="#150E09" stroke="#F6C343" stroke-width="2.5"/>
+      <g stroke="#F6C343" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <path d="M401 299h15v6a4.5 4.5 0 0 1-4.5 4.5h-6a4.5 4.5 0 0 1-4.5-4.5z" fill="#150E09" stroke-width="3"/>
+        <path d="M416 301q6 0 6 4 0 4-6 4" stroke-width="3"/>
+        <path d="M405 294q2-3 0-5 M411 294q2-3 0-5" stroke-width="2.6" opacity=".85"/>
+      </g>
+      <text class="bold" x="431" y="311" fill="#FFE9A8">Ngopi</text>
+    </g>
+
+    <!-- MM93 badges -->
+    <g transform="translate(64, 348)">
+      <rect width="184" height="48" rx="24" fill="url(#badge)" stroke="#F6C343" stroke-width="2.5"/>
+      <text class="bold" x="92" y="32" font-size="22" font-weight="700" fill="#FFF7E8" text-anchor="middle" letter-spacing="1">MM93 · #93</text>
+      <rect x="200" y="0" width="286" height="48" rx="24" fill="#120C08" stroke="#FF6B00" stroke-width="2.5"/>
+      <text class="bold" x="343" y="31" font-size="19" font-weight="700" fill="#F6C343" text-anchor="middle" letter-spacing="1">10× WORLD CHAMPION</text>
+    </g>
+
+    <!-- tagline -->
+    <text class="bold" x="66" y="432" font-size="18" font-weight="700" fill="#C9A98A">Fans garis keras Marc Márquez — gas pol, jangan takut lean angle.</text>
+
+    <!-- sparkles & bolts -->
+    <g transform="translate(660, 96)"><use href="#sparkle" fill="#F6C343" opacity=".75" transform="scale(.9)"/></g>
+    <g transform="translate(700, 200)"><use href="#sparkle" fill="#FF6B00" opacity=".55" transform="scale(.6)"/></g>
+  </g>
+
+  <rect x="1.5" y="1.5" width="1117" height="457" rx="24.5" fill="none" stroke="url(#goldbar)" stroke-opacity=".55" stroke-width="3"/>
+</svg>

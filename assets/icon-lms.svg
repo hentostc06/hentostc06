@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="Ikon Course LMS">
   <title>Course LMS</title>
-  <rect x="2" y="2" width="92" height="92" rx="24" fill="#12191F" stroke="#3A2A22" stroke-width="3"/>
-  <path d="M48 40 C 40 33 29 33 21 37 V73 C 30 69 40 69 48 76 Z" fill="#E8EFF9" stroke="#E8B4A0" stroke-width="4.5" stroke-linejoin="round"/>
-  <path d="M48 40 C 56 33 67 33 75 37 V73 C 66 69 56 69 48 76 Z" fill="#E8EFF9" stroke="#E8B4A0" stroke-width="4.5" stroke-linejoin="round"/>
-  <path d="M0 7 C -10 -1 -8 -11 0 -5 C 8 -11 10 -1 0 7 Z" fill="#E4002B" transform="translate(34, 51) scale(.72)"/>
-  <path d="M56 47 H68 M56 55 H65" stroke="#E8B4A0" stroke-width="3.5" stroke-linecap="round"/>
-  <path d="M22 30 L48 16 L74 30 L48 44 Z" fill="#E4002B" stroke="#E8B4A0" stroke-width="4.5" stroke-linejoin="round"/>
-  <path d="M74 30 V44" fill="none" stroke="#E8B4A0" stroke-width="3.5" stroke-linecap="round"/>
-  <circle cx="74" cy="47" r="4" fill="#FF6B00" stroke="#E8B4A0" stroke-width="3"/>
+  <rect x="2" y="2" width="92" height="92" rx="24" fill="#140E0A" stroke="#4A2E18" stroke-width="3"/>
+  <path d="M48 40 C 40 33 29 33 21 37 V73 C 30 69 40 69 48 76 Z" fill="#FFF3DE" stroke="#F0C79A" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M48 40 C 56 33 67 33 75 37 V73 C 66 69 56 69 48 76 Z" fill="#FFF3DE" stroke="#F0C79A" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M0 7 C -10 -1 -8 -11 0 -5 C 8 -11 10 -1 0 7 Z" fill="#D6001C" transform="translate(34, 51) scale(.72)"/>
+  <path d="M56 47 H68 M56 55 H65" stroke="#F0C79A" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M22 30 L48 16 L74 30 L48 44 Z" fill="#D6001C" stroke="#F0C79A" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M74 30 V44" fill="none" stroke="#F0C79A" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="74" cy="47" r="4" fill="#FF6B00" stroke="#F0C79A" stroke-width="3"/>
   <g transform="translate(80, 66)">
-    <path d="M0 -7 Q 1.3 -1.3 7 0 Q 1.3 1.3 0 7 Q -1.3 1.3 -7 0 Q -1.3 -1.3 0 -7 Z" fill="#FBBF24"/>
+    <path d="M0 -7 Q 1.3 -1.3 7 0 Q 1.3 1.3 0 7 Q -1.3 1.3 -7 0 Q -1.3 -1.3 0 -7 Z" fill="#F6C343"/>
   </g>
 </svg>
